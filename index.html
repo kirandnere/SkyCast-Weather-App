@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Kiran Nere</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city...">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <h2 class="city">Khandavi</h2>
+
+        <div class="weather-info">
+            <h1 class="temp-container">
+                <span class="temp-val">--</span><span class="unit">°C</span>
+            </h1>
+            <p class="description">Clear Sky</p>
+        </div>
+
+        <div class="aqi-pill">
+            <span>🍃 AQI <span class="aqi-val">--</span></span>
+        </div>
+
+        <div class="details-container">
+            <div class="detail-item">
+                <p class="humidity-val">--%</p>
+                <p>Humidity</p>
+            </div>
+            <div class="detail-item">
+                <p class="wind-val">-- km/h</p>
+                <p>Wind</p>
+            </div>
+        </div>
+
+        <div class="forecast-section">
+            <h3>5-Day Forecast</h3>
+            <div class="forecast-container" id="forecast-container">
+                </div>
+        </div>
+
+        <div class="credits">
+            <p>Developed by <span class="name">Kiran Nere</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
